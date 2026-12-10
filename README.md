@@ -223,30 +223,25 @@ The tests cover:
 - Confidence scores are not calibrated clinical probabilities.
 - The model does not replace professional medical evaluation.
 
-## 11. AI Usage Disclosure
+## 11. AI Usage
 
-AI assistance was used during development and debugging.
+- **Tool:** Claude (Anthropic) – used as a learning and problem-solving assistant during development.
+- **Areas of assistance:**
+  - Clarifying doubts about Python, Streamlit and Scikit-learn.
+  - Understanding machine learning concepts and model evaluation.
+  - Getting suggestions for debugging errors.
+  - Exploring approaches for UI improvements.
+  - Clarifying testing and deployment steps.
+- **What I personally verified / changed:**
+  - Ran the application locally and checked its functionality.
+  - Executed the automated test suite and verified all 24 tests passed.
+  - Tested symptom submission and prediction results.
+  - Verified saving and viewing prediction results.
+  - Debugged and checked the final confidence gauge display.
+  - Deployed the application and verified the live version.
 
-**AI tool:** ChatGPT (OpenAI).
+AI was used to clarify doubts and support problem-solving. I was responsible for integrating, testing and verifying the final application.
 
-**Areas where AI assistance was used:**
-
-- Streamlit code assistance.
-- error resolution.
-- Test execution guidance.
-- README documentation.
-- Improving the results-page gauge visualisation.
-
-**Developer verification and contributions:**
-
-- Reviewed and ran the application locally.
-- Executed the automated test suite and verified that all 24 tests passed.
-- Tested symptom submission and prediction results.
-- Verified that saving and viewing saved results worked.
-- Checked the deployed application and gauge rendering.
-- Committed and pushed application changes to GitHub.
-
-AI-generated suggestions were reviewed and tested during development.
 
 ## 12. Deployment
 
