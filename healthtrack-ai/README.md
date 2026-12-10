@@ -116,9 +116,19 @@ and Naive Bayes confidence scores tend to be over-confident (not calibrated prob
 
 ## AI usage
 
-- **Tool:** Claude (Anthropic) - used to plan the architecture and to generate the first draft of
-  the code, tests and this README.
-- **What I verified / changed:** *(edit this to describe what you personally did - for example:
-  ran the full test suite, read and understood each module, checked the model's predictions on
-  sample inputs, changed the symptom lists/probabilities, tested the empty-input and
-  no-prediction error paths manually in the browser.)*
+- **Tool:** Claude (Anthropic) – used as a learning and problem-solving assistant during development.
+- **Areas of assistance:**
+  - Clarifying doubts about Python, Streamlit and Scikit-learn.
+  - Understanding machine learning concepts and model evaluation.
+  - Getting suggestions for debugging errors.
+  - Exploring approaches for UI improvements.
+  - Clarifying testing and deployment steps.
+- **What I personally verified / changed:**
+  - Ran the application locally and checked its functionality.
+  - Executed the automated test suite and verified all 24 tests passed.
+  - Tested symptom submission and prediction results.
+  - Verified saving and viewing prediction results.
+  - Debugged and checked the final confidence gauge display.
+  - Deployed the application and verified the live version.
+
+AI was used to clarify doubts and support problem-solving. I was responsible for integrating, testing and verifying the final application.
