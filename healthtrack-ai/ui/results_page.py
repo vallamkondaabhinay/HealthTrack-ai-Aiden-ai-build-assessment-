@@ -1,4 +1,3 @@
-
 """Page 2: predicted conditions with confidence scores + save option."""
 
 import logging
