@@ -1,0 +1,10 @@
+{
+  "test_rows": 208,
+  "accuracy": 0.9519230769230769,
+  "top3_accuracy": 0.9951923076923077,
+  "partial_input_rows": 189,
+  "partial_input_top3_accuracy": 0.9312169312169312,
+  "train_rows": 832,
+  "conditions": 13,
+  "symptoms": 29
+}

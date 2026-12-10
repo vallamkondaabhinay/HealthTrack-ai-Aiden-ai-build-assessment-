@@ -1,0 +1,1041 @@
+symptoms,condition
+headache;dizziness;chest pain;fatigue;pale skin,Anemia
+cough;fatigue;shortness of breath;wheezing;chest pain,Asthma
+diarrhea;nausea;fatigue,Gastroenteritis
+pain behind eyes;joint pain;fatigue;rash;fever,Dengue Fever
+wheezing;cough;chest pain,Asthma
+shortness of breath;cough;fever,Pneumonia
+cough;loss of appetite;fatigue;shortness of breath;chills,Pneumonia
+sneezing;cough;sore throat;runny nose,Common Cold
+cough;body aches;fatigue;fever;sore throat,Influenza
+runny nose;sneezing;itchy eyes,Allergic Rhinitis
+headache;dizziness;pale skin;fatigue,Anemia
+abdominal pain;frequent urination;burning urination,Urinary Tract Infection
+shortness of breath;wheezing;cough,Asthma
+cough;fever;chills,Pneumonia
+cough;runny nose;itchy eyes;sneezing,Allergic Rhinitis
+runny nose;sneezing,Common Cold
+fatigue;dizziness;pale skin,Anemia
+burning urination;nausea,Urinary Tract Infection
+cough;fatigue,Common Cold
+abdominal pain;vomiting;nausea,Food Poisoning
+nausea;diarrhea;abdominal pain,Food Poisoning
+swollen glands;fever;rash;sore throat,Strep Throat
+sneezing;sore throat;runny nose,Common Cold
+diarrhea;loss of appetite;fever;vomiting;fatigue;nausea,Gastroenteritis
+sneezing;fever;rash;sore throat;swollen glands,Strep Throat
+pale skin;shortness of breath;fatigue;dizziness,Anemia
+sore throat;cough;sneezing;runny nose,Common Cold
+shortness of breath;cough;chest pain;wheezing,Asthma
+sore throat;runny nose;sneezing;cough,Common Cold
+abdominal pain;frequent urination;burning urination,Urinary Tract Infection
+swollen glands;fever;sore throat,Strep Throat
+cough;shortness of breath;loss of appetite;fatigue;chest pain,Pneumonia
+headache;fatigue;pain behind eyes;rash;nausea;joint pain;fever,Dengue Fever
+fatigue;nausea;fever;headache;joint pain;pain behind eyes,Dengue Fever
+headache;sore throat;cough;sneezing;runny nose,Common Cold
+chest pain;abdominal pain;burning urination;nausea,Urinary Tract Infection
+body aches;cough;fever;fatigue;loss of taste;loss of smell;sore throat,COVID-19
+sensitivity to light;headache;dizziness,Migraine
+fatigue;nausea;runny nose;sensitivity to light;headache,Migraine
+fever;frequent urination;burning urination,Urinary Tract Infection
+runny nose;itchy eyes;sneezing;headache,Allergic Rhinitis
+cough;body aches;sore throat;fatigue;chills;fever,Influenza
+headache;fatigue;nausea;fever,Dengue Fever
+fever;swollen glands;sore throat;headache,Strep Throat
+cough;body aches;headache;fever;fatigue;chills,Influenza
+fatigue;nausea;dizziness;sensitivity to light;headache;vomiting,Migraine
+cough;wheezing;fatigue;chest pain;shortness of breath,Asthma
+sore throat;sneezing,Common Cold
+loss of smell;body aches;fatigue;sore throat;cough;loss of taste,COVID-19
+diarrhea;abdominal pain;wheezing;nausea,Food Poisoning
+sore throat;fatigue,COVID-19
+fatigue;chest pain;cough,Asthma
+vomiting;abdominal pain;nausea;diarrhea,Food Poisoning
+fever;nausea;vomiting;abdominal pain;diarrhea,Food Poisoning
+loss of taste;fever;headache;fatigue;cough;body aches,COVID-19
+loss of taste;body aches;headache;cough;sore throat,COVID-19
+nausea;swollen glands;sore throat,Strep Throat
+abdominal pain;frequent urination;joint pain;burning urination,Urinary Tract Infection
+burning urination;frequent urination;abdominal pain,Urinary Tract Infection
+diarrhea;loss of appetite;vomiting;abdominal pain;wheezing,Gastroenteritis
+sneezing;sore throat;runny nose;cough,Common Cold
+dizziness;pale skin;fatigue,Anemia
+fatigue;body aches;cough;fever;loss of taste;headache,COVID-19
+loss of taste;headache;nausea;fatigue;body aches;fever;joint pain;pain behind eyes,Dengue Fever
+fever;cough;loss of appetite;shortness of breath;chest pain,Pneumonia
+fever;vomiting;fatigue;loss of appetite;abdominal pain;nausea;loss of taste,Gastroenteritis
+shortness of breath;fatigue;fever;pain behind eyes;rash;headache,Dengue Fever
+fatigue;pale skin;shortness of breath,Anemia
+headache;sore throat;swollen glands,Strep Throat
+shortness of breath;cough;fever,Pneumonia
+pale skin;wheezing;fatigue,Anemia
+fatigue;cough;wheezing;shortness of breath,Asthma
+cough;fever;loss of appetite;chills;body aches;sore throat,Influenza
+nausea;body aches;pain behind eyes;fatigue;fever;rash,Dengue Fever
+burning urination;wheezing;fatigue;cough;shortness of breath,Asthma
+cough;runny nose,Common Cold
+swollen glands;fatigue;fever;sore throat,Strep Throat
+runny nose;sneezing;loss of taste,Allergic Rhinitis
+nausea;vomiting;diarrhea,Food Poisoning
+fever;joint pain;swollen glands;sore throat;nausea,Strep Throat
+swollen glands;fever;sore throat,Strep Throat
+fatigue;loss of smell;fever;wheezing;cough;headache,COVID-19
+loss of taste;headache;shortness of breath;fever,COVID-19
+headache;fever;fatigue,Dengue Fever
+headache;sore throat,Strep Throat
+nausea;fever;vomiting;diarrhea,Food Poisoning
+sore throat;runny nose;sneezing,Common Cold
+cough;joint pain;wheezing;chest pain;shortness of breath,Asthma
+fatigue;fever;headache;runny nose;sneezing;cough,Common Cold
+joint pain;fatigue;headache;vomiting;body aches;pain behind eyes;fever,Dengue Fever
+sore throat;swollen glands;fever,Strep Throat
+sensitivity to light;dizziness;nausea;headache,Migraine
+wheezing;cough;chest pain;shortness of breath,Asthma
+itchy eyes;sneezing;runny nose,Allergic Rhinitis
+headache;vomiting;sensitivity to light;fatigue;nausea,Migraine
+diarrhea;abdominal pain;fever;nausea;vomiting,Gastroenteritis
+vomiting;sensitivity to light;headache,Migraine
+chills;loss of appetite;headache;cough;body aches;sore throat;fever,Influenza
+fever;cough;loss of appetite;fatigue;headache;chills;body aches,Influenza
+fatigue;body aches;chills;fever;cough;loss of appetite;headache,Influenza
+fatigue;cough;chills;body aches;loss of appetite;fever;headache,Influenza
+body aches;headache;fever;loss of smell;cough,COVID-19
+swollen glands;sore throat;headache;fever;rash,Strep Throat
+shortness of breath;chest pain;cough;wheezing,Asthma
+chest pain;loss of appetite;sore throat;shortness of breath;cough;fever,Pneumonia
+body aches;loss of taste;sore throat;loss of smell,COVID-19
+loss of appetite;frequent urination;burning urination,Urinary Tract Infection
+fatigue;body aches;pain behind eyes;fever;headache,Dengue Fever
+fatigue;runny nose;sneezing;itchy eyes,Allergic Rhinitis
+nausea;fatigue;fever;loss of appetite;diarrhea;vomiting,Gastroenteritis
+abdominal pain;loss of appetite;vomiting;diarrhea,Gastroenteritis
+sore throat;cough;burning urination;runny nose;sneezing,Common Cold
+fatigue;fever;body aches;chills;headache,Influenza
+cough;itchy eyes;sneezing;runny nose;headache,Allergic Rhinitis
+headache;sensitivity to light;nausea,Migraine
+dizziness;pale skin;fatigue;sore throat;shortness of breath,Anemia
+headache;sore throat,Strep Throat
+fatigue;vomiting;body aches;cough;loss of smell,COVID-19
+joint pain;fatigue;body aches;fever;headache;pain behind eyes;rash;vomiting,Dengue Fever
+pale skin;fatigue;shortness of breath,Anemia
+shortness of breath;chest pain;cough;wheezing,Asthma
+vomiting;abdominal pain;nausea;diarrhea,Gastroenteritis
+loss of taste;shortness of breath;loss of smell;cough;fatigue;headache,COVID-19
+fatigue;loss of appetite;cough;fever;chills,Pneumonia
+sore throat;headache;swollen glands;fever,Strep Throat
+sore throat;cough;headache;body aches;loss of taste,COVID-19
+sneezing;itchy eyes,Allergic Rhinitis
+chills;fever;headache;cough;dizziness;sore throat;fatigue;body aches,Influenza
+vomiting;abdominal pain;nausea;diarrhea,Food Poisoning
+chest pain;fatigue;runny nose;sneezing;sore throat,Common Cold
+fatigue;cough;runny nose;headache,Common Cold
+fatigue;pale skin;dizziness;headache,Anemia
+itchy eyes;headache,Allergic Rhinitis
+sore throat,Strep Throat
+headache;sore throat;fever,Strep Throat
+nausea;fever;fatigue;abdominal pain;diarrhea;vomiting,Gastroenteritis
+fever;loss of taste;dizziness;cough;sore throat,COVID-19
+fever;sore throat,Strep Throat
+nausea;diarrhea;vomiting;abdominal pain,Food Poisoning
+sneezing;itchy eyes,Allergic Rhinitis
+diarrhea;vomiting;pain behind eyes;abdominal pain,Food Poisoning
+headache;fever;shortness of breath;sore throat;fatigue,COVID-19
+fatigue;loss of appetite;nausea;abdominal pain;fever;diarrhea,Gastroenteritis
+sore throat;rash,Strep Throat
+fever;fatigue;headache;loss of taste;cough,COVID-19
+dizziness;pale skin;fatigue;shortness of breath,Anemia
+headache;fatigue;fever;body aches,COVID-19
+abdominal pain;frequent urination;burning urination;sore throat,Urinary Tract Infection
+sore throat;fever,Strep Throat
+nausea;headache,Migraine
+swollen glands;fever;headache;sore throat,Strep Throat
+burning urination;frequent urination,Urinary Tract Infection
+sneezing;sore throat;runny nose,Common Cold
+shortness of breath,Pneumonia
+burning urination;fever;frequent urination,Urinary Tract Infection
+cough;shortness of breath;fatigue;fever;loss of appetite;chest pain,Pneumonia
+headache;body aches;fatigue;cough,COVID-19
+vomiting;headache;sensitivity to light;nausea,Migraine
+shortness of breath;fatigue,COVID-19
+nausea;abdominal pain,Food Poisoning
+rash;swollen glands;nausea;fever;sore throat,Strep Throat
+fever;joint pain;headache;pain behind eyes;fatigue;nausea;body aches,Dengue Fever
+diarrhea;vomiting;nausea;abdominal pain;shortness of breath,Food Poisoning
+joint pain;fever;nausea;fatigue;headache;rash;chest pain;vomiting,Dengue Fever
+fatigue;cough;chills;body aches;fever,Influenza
+vomiting;pain behind eyes;fever;fatigue;joint pain,Dengue Fever
+chills;cough;headache;fatigue;body aches,Influenza
+fatigue;shortness of breath;fever;chills;chest pain;cough,Pneumonia
+cough;runny nose;sneezing,Common Cold
+fever;rash;body aches;pain behind eyes;vomiting;joint pain;nausea,Dengue Fever
+sensitivity to light;headache;joint pain;fatigue;fever;nausea,Dengue Fever
+chills;fatigue;fever,Pneumonia
+headache;sensitivity to light;fatigue,Migraine
+nausea;fever;joint pain,Dengue Fever
+fatigue;body aches;pain behind eyes;vomiting;joint pain;fever;rash,Dengue Fever
+nausea;vomiting;abdominal pain;diarrhea;chills,Food Poisoning
+swollen glands;sore throat;headache,Strep Throat
+pain behind eyes;body aches;joint pain;fatigue;fever;headache;nausea,Dengue Fever
+itchy eyes;runny nose;sensitivity to light,Allergic Rhinitis
+loss of smell;vomiting;diarrhea;nausea,Food Poisoning
+fever;sore throat;swollen glands,Strep Throat
+vomiting;fatigue;nausea;fever;abdominal pain;diarrhea,Gastroenteritis
+sensitivity to light;headache,Migraine
+rash;fever;fatigue;joint pain;headache,Dengue Fever
+pale skin;fatigue;chills;headache,Anemia
+headache;cough;fever;sore throat;body aches;fatigue;shortness of breath,COVID-19
+body aches;fever;joint pain;headache;pain behind eyes,Dengue Fever
+cough;fatigue;fever,COVID-19
+chills;body aches;cough;headache,Influenza
+fever;sore throat;swollen glands;nausea,Strep Throat
+shortness of breath;chest pain;wheezing;fatigue;cough,Asthma
+fever;cough;fatigue;loss of appetite;chest pain,Pneumonia
+fever;loss of appetite;burning urination;diarrhea;nausea,Gastroenteritis
+sore throat;fever;nausea,Strep Throat
+sore throat;sneezing;fatigue,Common Cold
+fever;fatigue;loss of appetite;body aches;chills,Influenza
+cough;fever;fatigue;chills;loss of appetite,Influenza
+fever;diarrhea;vomiting;abdominal pain;frequent urination,Food Poisoning
+loss of appetite;fatigue;sore throat;headache;body aches;chills;fever,Influenza
+shortness of breath;fatigue;fever;chills;chest pain,Pneumonia
+sore throat;runny nose;sneezing,Common Cold
+sensitivity to light;headache;dizziness;vomiting,Migraine
+abdominal pain;diarrhea;chills;vomiting;nausea,Food Poisoning
+chills;fatigue;vomiting;headache;fever;body aches;joint pain,Dengue Fever
+fever;rash;sore throat;headache,Strep Throat
+abdominal pain;diarrhea;fever;fatigue,Gastroenteritis
+loss of appetite;headache;fatigue;sore throat;cough;fever;body aches,Influenza
+shortness of breath;wheezing;fatigue,Asthma
+fatigue;dizziness;pale skin,Anemia
+shortness of breath,Pneumonia
+nausea;diarrhea;abdominal pain;vomiting,Food Poisoning
+loss of smell;fever;cough;sore throat;body aches,COVID-19
+body aches;fever;cough;fatigue;loss of appetite,Influenza
+joint pain;body aches;fever;nausea;headache,Dengue Fever
+cough;fatigue;fever;loss of appetite,Pneumonia
+fever;fatigue;loss of taste;loss of smell;cough;sore throat;body aches;headache,COVID-19
+fatigue;runny nose;itchy eyes,Allergic Rhinitis
+runny nose;cough;sneezing,Allergic Rhinitis
+burning urination;abdominal pain,Urinary Tract Infection
+headache;dizziness;sensitivity to light;sneezing,Migraine
+chest pain;shortness of breath;cough,Pneumonia
+cough;runny nose;sneezing,Common Cold
+rash;pain behind eyes;fatigue;headache;body aches;fever;joint pain;nausea,Dengue Fever
+cough;itchy eyes;sneezing,Allergic Rhinitis
+sneezing;runny nose;cough,Common Cold
+nausea;vomiting;diarrhea;chills,Food Poisoning
+vomiting;fatigue;nausea;abdominal pain;chest pain;diarrhea,Gastroenteritis
+wheezing;cough;shortness of breath;chest pain,Asthma
+burning urination;frequent urination,Urinary Tract Infection
+headache;sore throat;loss of taste;cough;frequent urination;body aches;loss of smell,COVID-19
+body aches;fatigue;sore throat;fever;cough;chills,Influenza
+chills;shortness of breath;fever;chest pain;cough,Pneumonia
+nausea;rash;joint pain;fever,Dengue Fever
+sensitivity to light;nausea;headache,Migraine
+burning urination;fever;abdominal pain;nausea;frequent urination,Urinary Tract Infection
+chills;itchy eyes;sneezing;runny nose,Allergic Rhinitis
+nausea;headache;fatigue,Migraine
+joint pain;headache;fever;pain behind eyes;body aches,Dengue Fever
+loss of taste;swollen glands;sore throat,Strep Throat
+loss of appetite;cough;chest pain;fatigue,Pneumonia
+loss of appetite;shortness of breath;wheezing;cough,Asthma
+sneezing;runny nose;sore throat;cough,Common Cold
+joint pain;vomiting;rash;fever,Dengue Fever
+sore throat;swollen glands;headache,Strep Throat
+diarrhea;chills;abdominal pain;vomiting,Food Poisoning
+runny nose;itchy eyes;sneezing,Allergic Rhinitis
+shortness of breath;wheezing;cough;chest pain,Asthma
+pale skin;fatigue,Anemia
+cough;runny nose;itchy eyes,Allergic Rhinitis
+vomiting;headache;fatigue;shortness of breath;pale skin,Anemia
+frequent urination;fever;burning urination,Urinary Tract Infection
+headache;chills;fatigue;fever;body aches,Influenza
+fever;fatigue;body aches;chills;cough,Influenza
+dizziness;pale skin;fatigue;chest pain,Anemia
+sneezing;cough;shortness of breath;runny nose,Common Cold
+fatigue;cough;loss of appetite;fever,Pneumonia
+cough;runny nose;sore throat;sneezing,Common Cold
+diarrhea;loss of appetite;abdominal pain;fever;nausea,Gastroenteritis
+vomiting;diarrhea;nausea;loss of appetite;abdominal pain;fatigue,Gastroenteritis
+nausea;diarrhea;sneezing;abdominal pain;vomiting,Gastroenteritis
+cough;fever;headache;sneezing,Common Cold
+sneezing;itchy eyes,Allergic Rhinitis
+runny nose;itchy eyes;sneezing,Allergic Rhinitis
+diarrhea;nausea;vomiting;abdominal pain,Food Poisoning
+runny nose;sore throat;sneezing,Common Cold
+frequent urination;burning urination;fever;abdominal pain,Urinary Tract Infection
+runny nose;headache;sneezing;sore throat;fatigue,Common Cold
+nausea;abdominal pain;loss of appetite;diarrhea,Gastroenteritis
+sore throat;cough;loss of smell;body aches,COVID-19
+cough;wheezing;shortness of breath,Asthma
+wheezing;shortness of breath;cough,Asthma
+wheezing;shortness of breath;cough,Asthma
+cough;wheezing;shortness of breath,Asthma
+vomiting;nausea;diarrhea,Food Poisoning
+pale skin;shortness of breath;fatigue;dizziness;chest pain,Anemia
+diarrhea;cough;headache;loss of taste;fatigue,COVID-19
+fatigue;loss of appetite;fever;shortness of breath;cough,Pneumonia
+diarrhea;abdominal pain;vomiting;nausea,Gastroenteritis
+runny nose;sneezing;itchy eyes;nausea,Allergic Rhinitis
+fatigue;loss of taste;fever;body aches,COVID-19
+wheezing;shortness of breath;fatigue;cough,Asthma
+loss of appetite;cough;shortness of breath;fatigue;chills;chest pain,Pneumonia
+wheezing;cough,Asthma
+cough;fatigue;fever;chills,Pneumonia
+fatigue;cough;chest pain;wheezing;shortness of breath,Asthma
+nausea;vomiting;diarrhea,Food Poisoning
+runny nose;cough;sneezing,Common Cold
+cough;sneezing;runny nose;fatigue,Common Cold
+shortness of breath;chills;chest pain;loss of appetite;cough,Pneumonia
+abdominal pain;fatigue;diarrhea;vomiting;loss of appetite;fever;nausea,Gastroenteritis
+fatigue;nausea;fever;abdominal pain;diarrhea;vomiting,Gastroenteritis
+dizziness;cough;shortness of breath,Asthma
+sore throat;headache;fatigue;chills;fever;body aches;cough,Influenza
+nausea;sensitivity to light;headache;vomiting,Migraine
+abdominal pain;frequent urination;burning urination,Urinary Tract Infection
+abdominal pain;nausea;diarrhea;vomiting,Gastroenteritis
+cough;loss of taste;fever;fatigue;loss of smell,COVID-19
+loss of smell;cough;loss of taste;fever;body aches;fatigue;headache,COVID-19
+body aches;loss of taste;loss of smell;fever,COVID-19
+fever;fatigue;shortness of breath;cough,Pneumonia
+loss of taste;fever;cough;loss of smell;fatigue,COVID-19
+runny nose;cough;itchy eyes,Allergic Rhinitis
+itchy eyes;fatigue;runny nose;sneezing;cough,Allergic Rhinitis
+abdominal pain;frequent urination;burning urination,Urinary Tract Infection
+itchy eyes;runny nose;sneezing,Allergic Rhinitis
+runny nose;sneezing;cough;sore throat;wheezing,Common Cold
+shortness of breath;pale skin;headache,Anemia
+pale skin;loss of appetite;fever;cough;chest pain,Pneumonia
+shortness of breath;chest pain;cough;fever,Pneumonia
+sore throat;fever;rash,Strep Throat
+cough;loss of taste;shortness of breath;loss of smell;fever;body aches,COVID-19
+sneezing;headache;itchy eyes;runny nose;cough,Allergic Rhinitis
+sore throat;body aches;fatigue;headache;cough;fever,COVID-19
+fatigue;sneezing;runny nose;sore throat;fever,Common Cold
+diarrhea;fatigue;vomiting;abdominal pain;nausea;loss of appetite,Gastroenteritis
+sneezing;headache;runny nose;itchy eyes,Allergic Rhinitis
+fatigue,Anemia
+fatigue;pale skin;shortness of breath;sneezing;headache,Anemia
+diarrhea;nausea;abdominal pain,Gastroenteritis
+cough;fever;chest pain;loss of appetite;shortness of breath,Pneumonia
+cough;loss of smell;headache;loss of taste;joint pain;fatigue,COVID-19
+fever;chest pain;cough;fatigue;shortness of breath,Pneumonia
+shortness of breath;fatigue,Anemia
+frequent urination;chills;burning urination;nausea,Urinary Tract Infection
+runny nose;cough;sneezing,Common Cold
+body aches;headache;shortness of breath;loss of smell;fever;fatigue;cough,COVID-19
+chills;nausea;vomiting;diarrhea;abdominal pain,Food Poisoning
+diarrhea;abdominal pain;loss of appetite;vomiting,Gastroenteritis
+frequent urination;burning urination,Urinary Tract Infection
+headache;cough;chills;fever;body aches;fatigue;dizziness,Influenza
+headache;fever;cough;loss of appetite;chills;fatigue;body aches,Influenza
+headache;loss of smell;cough;fatigue,COVID-19
+headache;rash;sore throat;swollen glands;fever,Strep Throat
+nausea;sensitivity to light;headache;abdominal pain,Migraine
+chills;chest pain;cough;fever;fatigue,Pneumonia
+headache;fatigue;loss of taste;loss of smell;cough,COVID-19
+frequent urination;nausea;abdominal pain;burning urination,Urinary Tract Infection
+abdominal pain;frequent urination;burning urination,Urinary Tract Infection
+shortness of breath;fatigue,Asthma
+fever;loss of appetite;cough,Influenza
+pale skin;fatigue,Anemia
+cough;chills;loss of appetite;body aches;fever;fatigue,Influenza
+frequent urination;abdominal pain,Urinary Tract Infection
+chest pain;cough;shortness of breath;wheezing,Asthma
+sneezing;cough;sore throat;runny nose,Common Cold
+diarrhea;nausea;abdominal pain,Gastroenteritis
+nausea;sensitivity to light;dizziness;headache,Migraine
+loss of appetite;cough;fever;fatigue;chills;body aches,Influenza
+fever;cough;shortness of breath,Pneumonia
+fever;fatigue;pain behind eyes;joint pain;rash;headache;vomiting;nausea,Dengue Fever
+runny nose;sneezing;cough,Common Cold
+headache;sensitivity to light;nausea,Migraine
+dizziness;loss of appetite;headache;sensitivity to light;nausea,Migraine
+chest pain;shortness of breath;cough;wheezing,Asthma
+headache;cough;fever;body aches;sore throat;fatigue,Influenza
+sensitivity to light;nausea;dizziness;headache;fatigue,Migraine
+body aches;fever;chills,Influenza
+headache;loss of appetite;cough;body aches;fever;sore throat;fatigue,Influenza
+fatigue,Anemia
+shortness of breath;chest pain;fatigue,Anemia
+headache;frequent urination;burning urination,Urinary Tract Infection
+vomiting;diarrhea;nausea;abdominal pain;chills,Food Poisoning
+cough;swollen glands;shortness of breath;wheezing,Asthma
+fever;pain behind eyes;nausea;fatigue,Dengue Fever
+fatigue;diarrhea;vomiting;fever;nausea;abdominal pain,Gastroenteritis
+sore throat;cough;loss of smell;shortness of breath;fever;headache;fatigue,COVID-19
+shortness of breath;wheezing;cough,Asthma
+sore throat;sneezing;abdominal pain,Common Cold
+diarrhea;vomiting;abdominal pain;nausea,Food Poisoning
+diarrhea;abdominal pain;vomiting;fever;nausea,Gastroenteritis
+loss of smell;shortness of breath;loss of taste;headache;fatigue,COVID-19
+pain behind eyes;rash,Dengue Fever
+fatigue;body aches;headache;fever;cough;loss of appetite,Influenza
+body aches;headache;chills;fatigue;fever;sore throat;loss of appetite,Influenza
+headache;dizziness;sensitivity to light;nausea,Migraine
+frequent urination;burning urination,Urinary Tract Infection
+nausea;chills;dizziness;headache;sensitivity to light,Migraine
+diarrhea;nausea;fever;vomiting;itchy eyes,Food Poisoning
+wheezing;shortness of breath;chest pain,Asthma
+diarrhea;abdominal pain;vomiting;nausea;fever,Food Poisoning
+vomiting;abdominal pain;nausea,Food Poisoning
+rash;body aches;pain behind eyes;fatigue;headache;fever,Dengue Fever
+headache;loss of smell;loss of taste;fever;cough,COVID-19
+runny nose;cough;pain behind eyes;itchy eyes;sneezing,Allergic Rhinitis
+runny nose;itchy eyes;headache;sneezing,Allergic Rhinitis
+sensitivity to light;headache;nausea;vomiting;dizziness,Migraine
+headache;sensitivity to light,Migraine
+sore throat;fever,Strep Throat
+fatigue;fever;body aches;headache,Influenza
+sneezing;fatigue;runny nose;itchy eyes,Allergic Rhinitis
+fever;cough,Pneumonia
+nausea;headache;sensitivity to light,Migraine
+dizziness;fatigue;pale skin,Anemia
+shortness of breath;cough;fatigue;pain behind eyes,Asthma
+pale skin,Anemia
+shortness of breath;cough,Pneumonia
+runny nose;sneezing,Allergic Rhinitis
+chills;cough;fever;chest pain;shortness of breath,Pneumonia
+runny nose;itchy eyes;sneezing,Allergic Rhinitis
+dizziness;shortness of breath;pale skin;headache;fatigue,Anemia
+cough;runny nose;itchy eyes;sneezing;headache,Allergic Rhinitis
+diarrhea,Gastroenteritis
+vomiting;nausea;sensitivity to light;headache;dizziness;fatigue,Migraine
+abdominal pain;burning urination;nausea,Urinary Tract Infection
+vomiting;nausea;headache;fatigue,Migraine
+shortness of breath;fatigue;loss of smell;loss of taste;fever;cough,COVID-19
+burning urination;frequent urination;abdominal pain;fever;shortness of breath,Urinary Tract Infection
+sore throat;fever;chills;headache;body aches;fatigue;cough,Influenza
+sneezing;sore throat;cough;joint pain;runny nose,Common Cold
+joint pain;loss of appetite;headache;fever;rash;nausea,Dengue Fever
+nausea;vomiting;abdominal pain;fatigue;diarrhea,Gastroenteritis
+loss of appetite;chest pain;chills;cough;shortness of breath;fever,Pneumonia
+sore throat;nausea;fever,Strep Throat
+burning urination;abdominal pain,Urinary Tract Infection
+diarrhea;abdominal pain;nausea,Food Poisoning
+cough;chills;chest pain;fatigue,Pneumonia
+dizziness;pale skin;shortness of breath;fatigue,Anemia
+cough;chest pain;wheezing,Asthma
+fever;sore throat;headache;swollen glands,Strep Throat
+diarrhea;vomiting;loss of appetite;nausea;fever;abdominal pain,Gastroenteritis
+sore throat;headache;runny nose;chest pain;sneezing;fatigue;fever,Common Cold
+fatigue;headache;joint pain;fever;pain behind eyes,Dengue Fever
+cough;fever;chills;fatigue;shortness of breath,Pneumonia
+cough;runny nose;headache;fatigue;sneezing;sore throat,Common Cold
+nausea;fever;headache;pain behind eyes;rash,Dengue Fever
+cough;sneezing;headache;runny nose,Allergic Rhinitis
+joint pain;fever;abdominal pain;body aches;fatigue;pain behind eyes;headache,Dengue Fever
+headache;nausea;sensitivity to light;fatigue,Migraine
+headache;body aches;sore throat;fatigue;fever,Influenza
+itchy eyes;runny nose;headache;sneezing,Allergic Rhinitis
+sensitivity to light;nausea;dizziness;headache,Migraine
+headache;fever;sore throat;swollen glands,Strep Throat
+cough;fatigue;chills;body aches;loss of appetite;fever,Influenza
+vomiting;nausea;sensitivity to light;headache;dizziness,Migraine
+sore throat;dizziness;runny nose;headache;sneezing;fatigue;cough,Common Cold
+chills;shortness of breath;frequent urination;cough;chest pain,Pneumonia
+cough;sneezing;sore throat;headache;runny nose,Common Cold
+diarrhea;vomiting;nausea,Food Poisoning
+cough;fatigue;shortness of breath;chest pain,Asthma
+fatigue;headache;pale skin;shortness of breath,Anemia
+loss of appetite;vomiting;abdominal pain;fatigue;nausea;diarrhea,Gastroenteritis
+diarrhea;abdominal pain;nausea;vomiting,Food Poisoning
+chest pain,Pneumonia
+pain behind eyes;burning urination;frequent urination,Urinary Tract Infection
+nausea;fever;chills;diarrhea,Food Poisoning
+fatigue;headache;sensitivity to light;nausea;vomiting;dizziness,Migraine
+shortness of breath;cough;wheezing,Asthma
+headache;fatigue;cough;shortness of breath;loss of smell,COVID-19
+nausea;headache,Migraine
+fatigue;dizziness;nausea;headache,Migraine
+vomiting;fatigue;diarrhea;loss of appetite;abdominal pain;nausea,Gastroenteritis
+sore throat;fever,Strep Throat
+fatigue;dizziness;pale skin;vomiting,Anemia
+vomiting;abdominal pain;nausea,Food Poisoning
+nausea;joint pain;headache;pain behind eyes;fever;rash;fatigue,Dengue Fever
+frequent urination;burning urination;fever,Urinary Tract Infection
+fever;frequent urination;burning urination,Urinary Tract Infection
+itchy eyes;sneezing;runny nose,Allergic Rhinitis
+sore throat;sneezing;fatigue;runny nose,Common Cold
+cough;sore throat;fatigue;runny nose,Common Cold
+burning urination;nausea;cough;abdominal pain,Urinary Tract Infection
+chest pain;cough;loss of appetite;fever;shortness of breath;fatigue;chills,Pneumonia
+body aches;fatigue;chills;headache;cough;fever,Influenza
+nausea;fatigue;abdominal pain;diarrhea;vomiting,Gastroenteritis
+headache;nausea;rash;joint pain;pain behind eyes;fever,Dengue Fever
+body aches;sensitivity to light;fever;loss of appetite;cough;headache;fatigue,Influenza
+vomiting;headache;sensitivity to light;fatigue;nausea,Migraine
+cough;fever;chills;body aches;fatigue;loss of appetite,Influenza
+burning urination;frequent urination;fever,Urinary Tract Infection
+fatigue;cough;runny nose;sneezing,Common Cold
+fatigue;loss of appetite;cough;fever;body aches;chills,Influenza
+sneezing;itchy eyes;runny nose,Allergic Rhinitis
+shortness of breath;dizziness;pale skin;fatigue;headache,Anemia
+abdominal pain;frequent urination;fever;burning urination,Urinary Tract Infection
+chills;fever;loss of appetite;body aches;fatigue,Influenza
+headache;rash;fever;nausea;sore throat,Strep Throat
+chills;diarrhea;nausea,Food Poisoning
+diarrhea;fever;vomiting;abdominal pain,Gastroenteritis
+burning urination;frequent urination,Urinary Tract Infection
+fatigue;cough;shortness of breath;wheezing,Asthma
+swollen glands;sore throat;fever,Strep Throat
+headache;sneezing;itchy eyes;runny nose,Allergic Rhinitis
+sneezing,Allergic Rhinitis
+loss of appetite;chills;cough;headache;fever;body aches,Influenza
+frequent urination,Urinary Tract Infection
+frequent urination;headache;body aches;fever;fatigue;nausea;rash,Dengue Fever
+dizziness;headache;fatigue;pale skin,Anemia
+fever;cough;fatigue;body aches;loss of taste,COVID-19
+itchy eyes;sneezing;runny nose,Allergic Rhinitis
+fever;swollen glands;sore throat;rash,Strep Throat
+vomiting;joint pain;body aches;pain behind eyes;nausea;fatigue;rash;fever,Dengue Fever
+diarrhea;chills;nausea;fever;vomiting,Food Poisoning
+nausea;dizziness;headache,Migraine
+shortness of breath;wheezing,Asthma
+abdominal pain;rash;fever;diarrhea;nausea;vomiting,Food Poisoning
+fatigue;pale skin;dizziness;headache,Anemia
+fever;body aches;joint pain;headache;nausea,Dengue Fever
+fever;rash;swollen glands;sore throat,Strep Throat
+cough;fatigue;fever;headache;body aches;chills;sore throat,Influenza
+runny nose;sore throat;sneezing;cough,Common Cold
+vomiting;headache;dizziness;fatigue;sensitivity to light,Migraine
+cough;fatigue;loss of smell;fever;sore throat;loss of taste,COVID-19
+shortness of breath;fatigue,Anemia
+headache;pain behind eyes;joint pain;fatigue;fever,Dengue Fever
+diarrhea;nausea;abdominal pain;vomiting,Gastroenteritis
+cough;wheezing;shortness of breath,Asthma
+fatigue;sneezing;sore throat;cough;runny nose,Common Cold
+abdominal pain;diarrhea;vomiting;fever,Gastroenteritis
+fever;headache;fatigue;cough;sore throat;loss of smell,COVID-19
+fatigue;dizziness;headache;pale skin,Anemia
+cough;chest pain;loss of appetite;fever,Pneumonia
+body aches;headache;nausea;joint pain;rash,Dengue Fever
+fever;nausea;sore throat;swollen glands,Strep Throat
+shortness of breath;cough;chest pain;wheezing;loss of smell,Asthma
+frequent urination;burning urination,Urinary Tract Infection
+sore throat;rash;fever;swollen glands,Strep Throat
+loss of smell;shortness of breath,COVID-19
+sore throat;pain behind eyes;fatigue;headache;body aches;fever;chills;cough,Influenza
+nausea;sensitivity to light;headache,Migraine
+shortness of breath;headache;pale skin;dizziness;fatigue,Anemia
+wheezing;chest pain;fatigue;shortness of breath,Asthma
+abdominal pain;burning urination;fever;frequent urination,Urinary Tract Infection
+sensitivity to light;headache;nausea;dizziness,Migraine
+pale skin;chest pain;sore throat;dizziness,Anemia
+fatigue;shortness of breath;cough;chest pain,Pneumonia
+wheezing;cough;chest pain;diarrhea;shortness of breath,Asthma
+fever;cough;headache;sore throat;fatigue;runny nose;sneezing,Common Cold
+shortness of breath;nausea;diarrhea;abdominal pain;fever;vomiting,Gastroenteritis
+sneezing;runny nose,Allergic Rhinitis
+headache;fatigue;shortness of breath;dizziness;pale skin,Anemia
+sneezing;fatigue;headache;itchy eyes;cough,Allergic Rhinitis
+shortness of breath;runny nose;fever;chest pain;cough,Pneumonia
+runny nose;itchy eyes;sneezing,Allergic Rhinitis
+fatigue;pale skin;chest pain,Anemia
+body aches;fever;headache;pain behind eyes;joint pain,Dengue Fever
+runny nose;sneezing,Allergic Rhinitis
+fever;fatigue;abdominal pain;vomiting,Gastroenteritis
+fever;headache;body aches;joint pain,Dengue Fever
+dizziness;pale skin;fatigue,Anemia
+diarrhea;abdominal pain;nausea,Gastroenteritis
+burning urination,Urinary Tract Infection
+itchy eyes;runny nose;sneezing,Allergic Rhinitis
+diarrhea;abdominal pain;vomiting;chills;nausea;fever,Food Poisoning
+fatigue;pale skin;sneezing;itchy eyes;headache;runny nose,Allergic Rhinitis
+headache;sneezing;itchy eyes,Allergic Rhinitis
+cough;shortness of breath;fever;chest pain,Pneumonia
+sensitivity to light;vomiting;headache,Migraine
+nausea;frequent urination;burning urination,Urinary Tract Infection
+fatigue;chest pain;cough;loss of appetite;shortness of breath,Pneumonia
+pain behind eyes;headache;rash;nausea;vomiting;sore throat;joint pain;fever,Dengue Fever
+frequent urination,Urinary Tract Infection
+fatigue;sore throat;sneezing;runny nose,Common Cold
+cough;shortness of breath;loss of smell;loss of taste;fever;fatigue;sore throat,COVID-19
+vomiting;rash;nausea;fatigue;pain behind eyes;headache;fever;chills,Dengue Fever
+vomiting;abdominal pain;fever;fatigue;nausea;loss of appetite,Gastroenteritis
+shortness of breath;fever;cough;fatigue,Pneumonia
+fever;sore throat;pain behind eyes;swollen glands,Strep Throat
+body aches;cough;fever;fatigue;sore throat;loss of appetite;chills,Influenza
+fatigue;fever;body aches;cough;chills;loss of appetite,Influenza
+sensitivity to light;headache;dizziness,Migraine
+shortness of breath;cough;fatigue;chills;chest pain,Pneumonia
+sneezing;itchy eyes;runny nose,Allergic Rhinitis
+nausea;sensitivity to light;dizziness;headache,Migraine
+fever;burning urination;frequent urination,Urinary Tract Infection
+headache;nausea;sensitivity to light,Migraine
+frequent urination;fever;abdominal pain,Urinary Tract Infection
+frequent urination;abdominal pain;fever;burning urination,Urinary Tract Infection
+wheezing;cough;shortness of breath,Asthma
+body aches;joint pain;pain behind eyes;fatigue;nausea;rash,Dengue Fever
+sore throat;headache;sneezing;cough;runny nose,Common Cold
+chest pain;shortness of breath;wheezing;fatigue,Asthma
+sneezing;runny nose,Allergic Rhinitis
+chills;fever;body aches;cough;fatigue,Influenza
+cough;fever;chills;body aches;sore throat,Influenza
+fever;swollen glands;sore throat,Strep Throat
+joint pain;nausea;body aches;headache;fever,Dengue Fever
+dizziness;fatigue;loss of smell;pale skin,Anemia
+dizziness;fatigue;headache,Anemia
+fatigue;nausea;abdominal pain;diarrhea;vomiting,Gastroenteritis
+burning urination;frequent urination,Urinary Tract Infection
+headache;dizziness;nausea;sensitivity to light,Migraine
+abdominal pain;diarrhea;fever;vomiting;nausea,Gastroenteritis
+pain behind eyes;fatigue;headache;nausea;fever;joint pain,Dengue Fever
+headache;shortness of breath;fatigue,Anemia
+itchy eyes;runny nose;sneezing;fatigue,Allergic Rhinitis
+sore throat;swollen glands;headache,Strep Throat
+sore throat;fatigue;runny nose;cough;sneezing,Common Cold
+abdominal pain;diarrhea,Gastroenteritis
+frequent urination;abdominal pain;burning urination;chills,Urinary Tract Infection
+nausea;sensitivity to light;headache;fatigue;dizziness,Migraine
+burning urination;fever;nausea,Urinary Tract Infection
+headache;cough;sneezing;runny nose,Allergic Rhinitis
+joint pain;sensitivity to light;nausea;headache,Migraine
+fatigue;body aches;cough;loss of appetite;chills;fever,Influenza
+vomiting;diarrhea;abdominal pain;nausea,Gastroenteritis
+fever;nausea;loss of appetite;vomiting;diarrhea,Food Poisoning
+nausea;fatigue,Anemia
+sore throat;loss of smell;headache;cough;loss of taste;shortness of breath,COVID-19
+sore throat;headache;rash,Strep Throat
+cough;fatigue;fever;chest pain;chills;shortness of breath;loss of appetite,Pneumonia
+headache;sensitivity to light;nausea,Migraine
+loss of appetite;chills;sore throat;headache;fatigue;fever,Influenza
+loss of appetite;sore throat;cough;body aches;chills,Influenza
+sore throat;fatigue;fever;body aches,Influenza
+nausea;vomiting;diarrhea,Food Poisoning
+vomiting;chills;abdominal pain;diarrhea,Food Poisoning
+wheezing;shortness of breath;swollen glands,Asthma
+fatigue;cough;shortness of breath;wheezing,Asthma
+diarrhea;abdominal pain;rash;nausea;fatigue;vomiting,Gastroenteritis
+pale skin;headache;dizziness;fatigue;shortness of breath,Anemia
+diarrhea;nausea;abdominal pain;vomiting,Food Poisoning
+headache;sensitivity to light;runny nose;vomiting,Migraine
+cough;runny nose;headache,Common Cold
+runny nose;cough;sneezing;itchy eyes;headache,Allergic Rhinitis
+nausea;abdominal pain;vomiting;diarrhea,Food Poisoning
+swollen glands;headache;sore throat;fever,Strep Throat
+cough;headache;runny nose;itchy eyes,Allergic Rhinitis
+headache;fatigue;cough;diarrhea;chills;fever,Influenza
+sore throat;headache;swollen glands,Strep Throat
+headache;sensitivity to light,Migraine
+fever;swollen glands;sore throat;rash,Strep Throat
+sore throat;cough;swollen glands;headache;runny nose,Common Cold
+fatigue;vomiting;abdominal pain;diarrhea,Gastroenteritis
+fatigue;sneezing;itchy eyes,Allergic Rhinitis
+itchy eyes;runny nose;headache;sneezing,Allergic Rhinitis
+nausea;pain behind eyes;body aches;fatigue;fever;headache;joint pain,Dengue Fever
+frequent urination;abdominal pain;burning urination,Urinary Tract Infection
+fatigue;headache;pale skin;dizziness,Anemia
+runny nose;sneezing;cough;fatigue,Common Cold
+frequent urination;abdominal pain;fever;burning urination,Urinary Tract Infection
+shortness of breath;cough;wheezing,Asthma
+headache;loss of smell;body aches;diarrhea;cough,COVID-19
+nausea;diarrhea;loss of appetite,Gastroenteritis
+fatigue;pale skin;shortness of breath;dizziness,Anemia
+burning urination;fever;frequent urination;abdominal pain,Urinary Tract Infection
+itchy eyes;sneezing;runny nose,Allergic Rhinitis
+cough;shortness of breath,Asthma
+fatigue;pale skin;shortness of breath;dizziness;headache,Anemia
+sensitivity to light;headache,Migraine
+abdominal pain;vomiting;nausea;diarrhea,Food Poisoning
+loss of appetite;fatigue;cough;fever;shortness of breath;chest pain,Pneumonia
+nausea;sensitivity to light;headache;dizziness,Migraine
+vomiting;abdominal pain;diarrhea;nausea;chills,Food Poisoning
+vomiting;abdominal pain;nausea;fever,Food Poisoning
+shortness of breath;fever;chest pain;cough;loss of appetite;chills;fatigue,Pneumonia
+sore throat;loss of smell;fever;fatigue,COVID-19
+fatigue;headache;sneezing;sore throat;runny nose,Common Cold
+runny nose;sneezing;cough;sore throat,Common Cold
+headache;fever;swollen glands;sore throat,Strep Throat
+chills;cough;fatigue;body aches;loss of appetite;fever,Influenza
+vomiting;loss of appetite;diarrhea,Gastroenteritis
+fatigue;cough;rash;loss of taste;fever;loss of smell,COVID-19
+wheezing;chest pain;cough;shortness of breath,Asthma
+fever;swollen glands;sore throat;rash;nausea,Strep Throat
+dizziness;sensitivity to light;nausea;vomiting;headache;fatigue,Migraine
+abdominal pain;diarrhea;vomiting;nausea,Gastroenteritis
+fever;nausea;vomiting;sore throat;diarrhea,Food Poisoning
+shortness of breath;fever;loss of taste;cough;loss of smell;sore throat,COVID-19
+cough;headache;fatigue;fever;shortness of breath;loss of taste,COVID-19
+fatigue;sneezing;itchy eyes;runny nose,Allergic Rhinitis
+fatigue;fever;cough;shortness of breath;chest pain,Pneumonia
+sore throat;fever;swollen glands,Strep Throat
+cough;shortness of breath;chills;fever;chest pain;fatigue,Pneumonia
+fatigue;cough;shortness of breath;wheezing,Asthma
+nausea;diarrhea;fatigue;vomiting;loss of appetite;abdominal pain,Gastroenteritis
+fatigue;sore throat;cough;body aches;chills,Influenza
+cough;runny nose;itchy eyes;sneezing,Allergic Rhinitis
+cough;shortness of breath,Asthma
+sore throat;fever;nausea;headache,Strep Throat
+sore throat;fever;rash,Strep Throat
+headache;sensitivity to light;nausea,Migraine
+fatigue;shortness of breath;cough;wheezing,Asthma
+dizziness;chest pain;fatigue;pale skin,Anemia
+rash;fever;sore throat;swollen glands,Strep Throat
+abdominal pain;burning urination,Urinary Tract Infection
+abdominal pain;frequent urination,Urinary Tract Infection
+fatigue;headache;dizziness;pale skin,Anemia
+cough;sore throat;body aches,Influenza
+itchy eyes;runny nose,Allergic Rhinitis
+fever;shortness of breath;cough;fatigue;chills;chest pain,Pneumonia
+shortness of breath;fever;chills;cough;loss of appetite;abdominal pain,Pneumonia
+body aches;fatigue;loss of appetite;chills;fever;headache;cough,Influenza
+fever;loss of smell;cough;fatigue,COVID-19
+chest pain;cough;chills;joint pain;fatigue;fever,Pneumonia
+headache;cough;sneezing,Common Cold
+wheezing;cough;shortness of breath,Asthma
+shortness of breath;fatigue;cough;fever;headache;loss of taste;loss of smell,COVID-19
+abdominal pain;loss of taste;vomiting,Food Poisoning
+frequent urination;burning urination;abdominal pain,Urinary Tract Infection
+frequent urination;burning urination,Urinary Tract Infection
+headache;pain behind eyes;joint pain;fatigue;fever;rash,Dengue Fever
+chills;shortness of breath;cough;chest pain;fever,Pneumonia
+dizziness;fatigue;pale skin;headache,Anemia
+cough;body aches;headache;chills;shortness of breath;fever;sore throat,Influenza
+cough;fatigue;loss of smell;body aches;loss of taste;fever,COVID-19
+cough;shortness of breath;fatigue,Asthma
+chest pain;shortness of breath;cough,Asthma
+abdominal pain;shortness of breath;fatigue;diarrhea,Gastroenteritis
+wheezing;fatigue;shortness of breath,Asthma
+sore throat;runny nose;cough,Common Cold
+headache;dizziness;sensitivity to light,Migraine
+vomiting;diarrhea;fever;nausea,Food Poisoning
+loss of smell;cough;shortness of breath;body aches;loss of taste;fatigue;headache;fever,COVID-19
+loss of appetite;loss of taste;cough;loss of smell;fever;fatigue;body aches,COVID-19
+abdominal pain;vomiting;diarrhea;nausea,Food Poisoning
+headache;dizziness;nausea;sensitivity to light,Migraine
+pale skin;fatigue,Anemia
+sneezing;itchy eyes;runny nose,Allergic Rhinitis
+chills;diarrhea;vomiting;nausea,Food Poisoning
+fever;pain behind eyes;body aches;fatigue;headache;joint pain,Dengue Fever
+nausea;chills;diarrhea;swollen glands;vomiting;abdominal pain,Food Poisoning
+fatigue;pale skin,Anemia
+runny nose;itchy eyes;sneezing,Allergic Rhinitis
+fatigue;dizziness;headache;pale skin,Anemia
+chest pain;shortness of breath;pale skin;dizziness,Anemia
+fever;swollen glands;sore throat,Strep Throat
+fever;sore throat;headache,Strep Throat
+wheezing;shortness of breath;cough,Asthma
+shortness of breath;fatigue;cough;wheezing,Asthma
+body aches;headache;chills;fatigue;loss of appetite;cough;fever,Influenza
+shortness of breath;sneezing;wheezing,Asthma
+abdominal pain;vomiting;diarrhea;nausea,Gastroenteritis
+frequent urination;burning urination;fatigue;fever;abdominal pain,Urinary Tract Infection
+sensitivity to light;headache;nausea;vomiting,Migraine
+nausea;pain behind eyes;fever;body aches;vomiting;headache;rash,Dengue Fever
+abdominal pain;vomiting;diarrhea,Food Poisoning
+fever;loss of smell;cough;shortness of breath;fatigue;body aches,COVID-19
+burning urination;abdominal pain;frequent urination,Urinary Tract Infection
+nausea;vomiting;diarrhea,Food Poisoning
+loss of appetite;cough;body aches;fatigue;fever,Pneumonia
+swollen glands;sore throat;headache;fever,Strep Throat
+sore throat;fever;loss of smell;fatigue;body aches,COVID-19
+fatigue;headache;cough,COVID-19
+nausea;dizziness;headache;pale skin;sensitivity to light,Migraine
+body aches;joint pain;nausea;pain behind eyes;vomiting;fever;headache,Dengue Fever
+headache;chills;body aches;sore throat;fever,Influenza
+loss of smell;headache;vomiting;fatigue;fever,COVID-19
+fever;body aches;headache;loss of taste;shortness of breath;fatigue;sore throat,COVID-19
+sore throat;rash;fever;swollen glands,Strep Throat
+rash;fever;headache;pain behind eyes;body aches;fatigue;nausea;vomiting,Dengue Fever
+cough;fever;body aches;fatigue;headache;sore throat,Influenza
+shortness of breath;fever;chest pain;cough,Pneumonia
+abdominal pain;nausea;fever,Gastroenteritis
+loss of appetite;cough;sore throat;fever;nausea;chills;fatigue,Influenza
+runny nose;itchy eyes,Allergic Rhinitis
+diarrhea;abdominal pain;nausea;vomiting;loss of appetite,Gastroenteritis
+headache,Migraine
+cough;sneezing;runny nose,Allergic Rhinitis
+cough;shortness of breath;fever;chills;fatigue,Pneumonia
+headache;vomiting,Migraine
+fatigue;headache;shortness of breath;dizziness;pale skin,Anemia
+nausea;abdominal pain;vomiting;diarrhea,Food Poisoning
+sore throat;swollen glands,Strep Throat
+loss of appetite;chest pain,Pneumonia
+fever;fatigue;loss of appetite;nausea;diarrhea;vomiting,Gastroenteritis
+nausea;frequent urination;burning urination;abdominal pain,Urinary Tract Infection
+loss of taste;cough;fever;fatigue;loss of smell;body aches;headache,COVID-19
+shortness of breath;chills;fever;cough,Pneumonia
+shortness of breath;cough;fever;chest pain;fatigue;loss of appetite,Pneumonia
+fever;loss of appetite;headache;body aches;chills,Influenza
+sneezing;sore throat;fatigue;headache;runny nose,Common Cold
+vomiting;diarrhea;chest pain;abdominal pain;nausea,Food Poisoning
+dizziness;shortness of breath;pale skin,Anemia
+abdominal pain,Food Poisoning
+nausea;fatigue;diarrhea;abdominal pain,Gastroenteritis
+headache;nausea;fatigue,Migraine
+vomiting;headache;nausea,Migraine
+sore throat;headache;fever;swollen glands,Strep Throat
+pain behind eyes;sneezing;itchy eyes,Allergic Rhinitis
+burning urination,Urinary Tract Infection
+joint pain;fever;body aches;pain behind eyes;rash,Dengue Fever
+cough;body aches;fever;fatigue;sore throat,Influenza
+sore throat;swollen glands,Strep Throat
+shortness of breath;loss of appetite;fever;fatigue;cough,Pneumonia
+itchy eyes,Allergic Rhinitis
+body aches;wheezing;shortness of breath;cough,Asthma
+sore throat;fever;swollen glands;nausea,Strep Throat
+cough;shortness of breath;loss of appetite;fever,Pneumonia
+shortness of breath;wheezing;cough,Asthma
+joint pain;sore throat;headache;sneezing;runny nose,Common Cold
+nausea;diarrhea;vomiting;abdominal pain,Food Poisoning
+headache;vomiting,Migraine
+abdominal pain;loss of appetite;vomiting;diarrhea;fatigue,Gastroenteritis
+shortness of breath;wheezing;loss of smell,Asthma
+loss of taste;fatigue;headache;fever;cough;loss of smell,COVID-19
+shortness of breath;cough,Asthma
+headache;cough;sneezing;runny nose;itchy eyes,Allergic Rhinitis
+sensitivity to light;loss of smell;cough;body aches;fever;sore throat,COVID-19
+runny nose;itchy eyes;cough,Allergic Rhinitis
+fever;nausea;pain behind eyes;fatigue;body aches;joint pain,Dengue Fever
+fever;vomiting;joint pain;rash;pain behind eyes,Dengue Fever
+chills;loss of appetite;headache;cough;fatigue;fever;body aches,Influenza
+vomiting;diarrhea;nausea;chills,Food Poisoning
+loss of appetite;abdominal pain;diarrhea;frequent urination;vomiting;nausea,Gastroenteritis
+vomiting;fatigue;fever;diarrhea,Gastroenteritis
+abdominal pain;fever;nausea,Gastroenteritis
+abdominal pain;vomiting;nausea;diarrhea,Gastroenteritis
+runny nose;sneezing;fatigue;sore throat,Common Cold
+chest pain;fever;shortness of breath;chills;fatigue,Pneumonia
+diarrhea;itchy eyes;headache;runny nose;sneezing,Allergic Rhinitis
+nausea;abdominal pain;diarrhea;vomiting,Gastroenteritis
+itchy eyes;sneezing;fatigue,Allergic Rhinitis
+vomiting;abdominal pain;fatigue;nausea;diarrhea;itchy eyes;loss of appetite,Gastroenteritis
+fatigue;loss of appetite;chills;cough;shortness of breath,Pneumonia
+fatigue;joint pain;headache;rash;fever;pain behind eyes,Dengue Fever
+diarrhea;vomiting;abdominal pain;nausea,Food Poisoning
+loss of appetite;fatigue;chills;fever;shortness of breath;chest pain;cough,Pneumonia
+pale skin;dizziness;fatigue,Anemia
+sore throat;swollen glands,Strep Throat
+pale skin;fatigue;headache;dizziness,Anemia
+dizziness;headache;wheezing;pale skin;fatigue,Anemia
+headache;sensitivity to light;nausea;dizziness,Migraine
+cough;loss of appetite;chills;shortness of breath,Pneumonia
+fatigue;runny nose;sneezing;headache,Common Cold
+pain behind eyes;vomiting;fatigue;nausea;headache;fever,Dengue Fever
+headache;fever;sore throat;swollen glands,Strep Throat
+frequent urination;burning urination;abdominal pain,Urinary Tract Infection
+itchy eyes;fatigue;cough,Common Cold
+sore throat;body aches;fever;cough;fatigue;loss of taste;loss of smell,COVID-19
+loss of taste;sore throat;fatigue,COVID-19
+loss of appetite;cough;body aches;fever;fatigue;chills;headache,Influenza
+nausea;abdominal pain;fever;diarrhea;vomiting,Gastroenteritis
+wheezing;shortness of breath;chest pain;dizziness,Asthma
+headache;rash;body aches;pain behind eyes;fever;joint pain;fatigue,Dengue Fever
+fever;swollen glands;sore throat,Strep Throat
+abdominal pain;vomiting,Food Poisoning
+fever;sore throat,Strep Throat
+body aches;pain behind eyes;fatigue;rash;fever;nausea;joint pain,Dengue Fever
+chills;fever;body aches;sore throat;fatigue;cough,Influenza
+shortness of breath;wheezing;cough,Asthma
+nausea;abdominal pain;diarrhea;vomiting,Food Poisoning
+fever;body aches;fatigue;vomiting;nausea;rash;pain behind eyes,Dengue Fever
+sore throat;cough;runny nose;sneezing,Common Cold
+fatigue;burning urination;cough;body aches,COVID-19
+diarrhea,Food Poisoning
+sneezing;runny nose;cough;sore throat,Common Cold
+sensitivity to light;dizziness;fatigue;nausea;headache,Migraine
+vomiting;headache;nausea;dizziness,Migraine
+wheezing;cough;shortness of breath,Asthma
+cough;sore throat;fever;fatigue;loss of smell,COVID-19
+wheezing;diarrhea;fever,Food Poisoning
+fever;chest pain;cough;shortness of breath,Pneumonia
+cough;sneezing;sore throat,Common Cold
+cough;wheezing;shortness of breath,Asthma
+runny nose;cough;sneezing,Allergic Rhinitis
+sensitivity to light;nausea;dizziness;headache,Migraine
+body aches;fatigue;fever;loss of taste;headache;shortness of breath,COVID-19
+abdominal pain;frequent urination,Urinary Tract Infection
+sore throat;rash;headache;swollen glands,Strep Throat
+joint pain;fatigue;sneezing;headache;pain behind eyes;fever;nausea;rash,Dengue Fever
+sore throat;swollen glands;headache;fever,Strep Throat
+vomiting;nausea,Food Poisoning
+frequent urination;burning urination;fever,Urinary Tract Infection
+fever;fatigue;loss of taste;headache;shortness of breath;cough,COVID-19
+dizziness;fatigue;pale skin,Anemia
+fatigue;headache;chest pain;loss of appetite;fever;chills;shortness of breath,Pneumonia
+diarrhea;nausea;abdominal pain,Gastroenteritis
+cough;fatigue;sore throat;runny nose;sneezing;sensitivity to light,Common Cold
+rash;fever;headache;fatigue;joint pain;nausea,Dengue Fever
+wheezing;shortness of breath;chest pain,Asthma
+fever;sore throat;rash;headache,Strep Throat
+nausea;headache;pain behind eyes;fever;body aches,Dengue Fever
+loss of smell;itchy eyes;runny nose;cough;sneezing,Allergic Rhinitis
+itchy eyes;runny nose;sneezing,Allergic Rhinitis
+chest pain;shortness of breath;fever;cough,Pneumonia
+dizziness;fatigue;pale skin;headache,Anemia
+headache;fatigue;vomiting;dizziness,Migraine
+cough;shortness of breath;fatigue;chest pain;fever,Pneumonia
+fever;cough;fatigue;loss of taste;loss of smell;shortness of breath,COVID-19
+nausea;joint pain;rash;headache;pain behind eyes;fever;fatigue,Dengue Fever
+sore throat;chills;cough;body aches;fever;headache,Influenza
+fever;abdominal pain;nausea;diarrhea,Food Poisoning
+joint pain;body aches;fatigue;nausea;rash;pain behind eyes;fever,Dengue Fever
+dizziness;shortness of breath;fatigue,Anemia
+frequent urination;burning urination;abdominal pain,Urinary Tract Infection
+wheezing;shortness of breath,Asthma
+frequent urination;burning urination,Urinary Tract Infection
+fatigue;shortness of breath;pale skin,Anemia
+abdominal pain;frequent urination,Urinary Tract Infection
+cough;fatigue;fever;loss of smell,COVID-19
+runny nose;headache;sneezing;sore throat,Common Cold
+diarrhea;nausea;chills;abdominal pain,Food Poisoning
+shortness of breath;fatigue;pale skin,Anemia
+nausea;fatigue;dizziness;headache;sensitivity to light,Migraine
+burning urination;frequent urination,Urinary Tract Infection
+shortness of breath;chest pain;wheezing;cough,Asthma
+fatigue;headache;chest pain;pale skin;shortness of breath,Anemia
+cough;fatigue;fever;loss of appetite;chills;sore throat,Influenza
+burning urination;joint pain;frequent urination,Urinary Tract Infection
+runny nose;dizziness;sneezing,Allergic Rhinitis
+diarrhea;abdominal pain;vomiting;loss of appetite;nausea,Gastroenteritis
+cough;itchy eyes;chills;fever;body aches;sore throat;headache;fatigue,Influenza
+headache;pain behind eyes;rash;nausea;fever,Dengue Fever
+pale skin;fatigue;headache;shortness of breath,Anemia
+frequent urination;burning urination,Urinary Tract Infection
+chest pain;chills;cough;fever,Pneumonia
+fatigue;sore throat;body aches;chills;headache;cough;fever,Influenza
+sneezing;sore throat;runny nose;fatigue;sensitivity to light,Common Cold
+dizziness;fatigue;pale skin;shortness of breath;chest pain,Anemia
+chest pain;dizziness;fatigue;pale skin;shortness of breath,Anemia
+runny nose;fatigue;sneezing;cough;sore throat,Common Cold
+runny nose;sneezing;fatigue,Common Cold
+fever;sore throat;swollen glands,Strep Throat
+fever;cough,Pneumonia
+sneezing;itchy eyes,Allergic Rhinitis
+rash;vomiting;joint pain;body aches;fatigue;pain behind eyes;headache;fever;nausea,Dengue Fever
+abdominal pain;cough;burning urination;frequent urination,Urinary Tract Infection
+headache;fever;pain behind eyes;nausea,Dengue Fever
+body aches;joint pain;abdominal pain;fever;pain behind eyes;headache,Dengue Fever
+nausea;headache,Migraine
+cough;fever,Pneumonia
+chest pain;cough;wheezing;shortness of breath,Asthma
+diarrhea;vomiting;nausea,Food Poisoning
+fatigue;diarrhea;nausea;fever;abdominal pain,Gastroenteritis
+fatigue;sensitivity to light;nausea;headache,Migraine
+swollen glands;sore throat;fever,Strep Throat
+diarrhea;vomiting;abdominal pain,Food Poisoning
+runny nose;sneezing;itchy eyes,Allergic Rhinitis
+fatigue;rash;shortness of breath;cough,Asthma
+sore throat;fever;chills;cough;loss of appetite;fatigue;body aches,Influenza
+frequent urination;burning urination,Urinary Tract Infection
+cough;chills;fatigue;loss of appetite;body aches;fever;headache,Influenza
+fever;body aches;cough;chills;fatigue,Influenza
+fatigue;pale skin;shortness of breath,Anemia
+loss of appetite;fatigue,Influenza
+loss of smell;cough;fever;sore throat;body aches,COVID-19
+headache;dizziness;sensitivity to light,Migraine
+nausea;diarrhea;vomiting,Food Poisoning
+frequent urination;burning urination;abdominal pain;loss of appetite,Urinary Tract Infection
+dizziness;chest pain;fatigue;pale skin,Anemia
+cough;sore throat;runny nose;headache;sneezing,Common Cold
+frequent urination;nausea;loss of smell;burning urination,Urinary Tract Infection
+swollen glands;sore throat;fever;headache;nausea,Strep Throat
+pale skin;shortness of breath;dizziness;rash;fatigue,Anemia
+fever;shortness of breath;cough;loss of appetite;chills,Pneumonia
+sneezing;runny nose;cough,Common Cold
+wheezing;body aches;shortness of breath,Asthma
+headache;fatigue;dizziness;nausea;sensitivity to light,Migraine
+diarrhea;nausea;abdominal pain;vomiting;fatigue,Gastroenteritis
+vomiting;nausea;chills;diarrhea;abdominal pain,Food Poisoning
+sneezing;sore throat;headache;fatigue;cough;runny nose,Common Cold
+nausea;abdominal pain;vomiting,Food Poisoning
+fever;diarrhea;vomiting;loss of appetite;fatigue;abdominal pain;nausea,Gastroenteritis
+sensitivity to light;dizziness;headache,Migraine
+dizziness;fatigue;shortness of breath;pale skin,Anemia
+nausea;dizziness;runny nose;sensitivity to light;headache,Migraine
+itchy eyes;headache;sneezing;runny nose,Allergic Rhinitis
+sore throat;runny nose;cough,Common Cold
+fever;headache;fatigue;joint pain,Dengue Fever
+abdominal pain;burning urination;frequent urination;pain behind eyes,Urinary Tract Infection
+headache;sensitivity to light;nausea,Migraine
+cough;wheezing;shortness of breath,Asthma
+dizziness;burning urination;shortness of breath;fatigue;pale skin,Anemia
+headache;dizziness;fatigue;shortness of breath,Anemia
+nausea;headache;sensitivity to light,Migraine
+abdominal pain;fatigue;fever;diarrhea;vomiting,Gastroenteritis
+cough;wheezing;shortness of breath,Asthma
+fever;cough;shortness of breath,Pneumonia
+headache;swollen glands;sore throat;fever,Strep Throat
+fatigue;sneezing;runny nose;sore throat,Common Cold
+nausea;fatigue;diarrhea;vomiting,Gastroenteritis
+nausea;chills;diarrhea;vomiting;abdominal pain,Food Poisoning
+runny nose;itchy eyes;cough,Allergic Rhinitis
+swollen glands;fever;sore throat,Strep Throat
+cough;body aches;fever;sore throat;fatigue,Influenza
+sneezing;cough;sore throat,Common Cold
+headache;dizziness;nausea;sensitivity to light,Migraine
+fever;vomiting;diarrhea;abdominal pain;nausea,Food Poisoning
+sore throat;sneezing;fatigue;runny nose,Common Cold
+chills;vomiting;diarrhea;abdominal pain;nausea,Food Poisoning
+nausea;vomiting;diarrhea;abdominal pain,Food Poisoning
+sore throat;swollen glands;headache;fever,Strep Throat
+frequent urination;burning urination,Urinary Tract Infection
+fever;loss of appetite;shortness of breath;cough;chest pain,Pneumonia
+fever;vomiting;chills;fatigue;rash;nausea;headache,Dengue Fever
+runny nose,Allergic Rhinitis
+headache;fever;cough;loss of taste;loss of smell;fatigue,COVID-19
+shortness of breath;fatigue;headache,Anemia
+chest pain;cough;fever;fatigue;chills,Pneumonia
+frequent urination;nausea;burning urination;abdominal pain,Urinary Tract Infection
+sore throat;fever;nausea;swollen glands,Strep Throat
+fatigue;pale skin;dizziness,Anemia
+abdominal pain;fatigue;loss of appetite;diarrhea;nausea,Gastroenteritis
+cough;runny nose;sore throat;headache,Common Cold
+loss of appetite;body aches;chills,Influenza
+headache;cough;fever;chills;body aches;fatigue;loss of appetite,Influenza
+shortness of breath;wheezing,Asthma
+sore throat;swollen glands,Strep Throat
+fever;dizziness;loss of appetite;vomiting;abdominal pain;nausea,Gastroenteritis
+frequent urination;abdominal pain;burning urination,Urinary Tract Infection
+sneezing;headache;cough;itchy eyes,Allergic Rhinitis
+nausea;diarrhea;vomiting;chills;fever;abdominal pain,Food Poisoning
+fatigue;fever;headache;cough;shortness of breath;loss of taste;loss of smell,COVID-19
+fever;joint pain;rash,Dengue Fever
+chills;cough;headache;body aches;fatigue;fever,Influenza
+abdominal pain;diarrhea;fatigue;nausea,Gastroenteritis
+fatigue;pale skin,Anemia
+headache;cough;itchy eyes;runny nose;fatigue;sneezing,Allergic Rhinitis
+pain behind eyes;headache;fatigue;chills;body aches;fever;vomiting,Dengue Fever
+diarrhea;vomiting;loss of appetite;nausea,Gastroenteritis
+frequent urination;burning urination,Urinary Tract Infection
+itchy eyes;runny nose;sneezing;cough,Allergic Rhinitis
+frequent urination;abdominal pain;fever;burning urination,Urinary Tract Infection
+fatigue;diarrhea;loss of appetite;nausea;abdominal pain,Gastroenteritis
+runny nose;itchy eyes;sneezing,Allergic Rhinitis
+abdominal pain;nausea;diarrhea;vomiting,Food Poisoning
+fever;sore throat;headache,Strep Throat
+joint pain;fatigue;pain behind eyes;nausea;headache;fever;vomiting,Dengue Fever
+headache;nausea;fatigue;fever,Dengue Fever
+fever;fatigue;shortness of breath,Pneumonia
+fatigue;headache;cough;body aches;fever;sore throat;chills,Influenza
+cough;wheezing;shortness of breath;pain behind eyes,Asthma
+burning urination,Urinary Tract Infection
+headache;sensitivity to light;dizziness;vomiting,Migraine
+fever;vomiting;nausea;chills;diarrhea,Food Poisoning
+nausea;sensitivity to light;headache,Migraine
+sneezing;runny nose;headache;shortness of breath;fatigue,Common Cold
+abdominal pain;nausea,Urinary Tract Infection
+vomiting;nausea;abdominal pain;diarrhea,Food Poisoning
+fever;diarrhea;nausea;vomiting,Food Poisoning
+chills,Asthma
+fatigue;pale skin;dizziness;shortness of breath;headache,Anemia
+cough;shortness of breath;wheezing;chest pain,Asthma
+dizziness;fatigue;headache,Anemia
+fatigue;cough;sore throat,Common Cold
+burning urination;sore throat;fever,Strep Throat
+abdominal pain;frequent urination;burning urination,Urinary Tract Infection
+headache;nausea;sensitivity to light,Migraine
+wheezing;fatigue;nausea;shortness of breath;chest pain;cough,Asthma
+fatigue;nausea;vomiting;diarrhea,Gastroenteritis
+runny nose;cough;fatigue;sneezing,Common Cold
+nausea;joint pain;body aches;rash;fatigue;fever,Dengue Fever
+body aches;headache;fever;shortness of breath;cough;frequent urination;loss of taste,COVID-19
+wheezing;itchy eyes;chest pain;cough;shortness of breath;fatigue,Asthma
+body aches;shortness of breath;loss of smell;fatigue;loss of taste;sore throat;cough,COVID-19
+swollen glands;fever;headache;sore throat,Strep Throat
+sore throat;fever;fatigue;loss of taste,COVID-19
+shortness of breath;fatigue;headache;fever;body aches;pain behind eyes;vomiting;rash;joint pain;nausea,Dengue Fever
+vomiting;fever;cough;diarrhea;fatigue;abdominal pain,Gastroenteritis
+diarrhea;abdominal pain;loss of appetite;fever;vomiting;nausea,Gastroenteritis
